@@ -14,6 +14,5 @@ I'm the founder of [TCUBE Media](https://tcubemedia.vercel.app), a marketing and
 - 📸 Main creator profile: [@beyond.kesav](https://www.instagram.com/beyond.kesav/)
 - 📸 Where the journey began: [@by.kesav](https://www.instagram.com/by.kesav/)
 - 💼 Agency: [@tcube_media](https://www.instagram.com/tcube_media/)
-- 🏍️ Exploring, biking and photography: [@the_boltt_](https://www.instagram.com/the_boltt_/)
 
 📍 Kakinada, Andhra Pradesh, India
